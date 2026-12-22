@@ -1,4 +1,6 @@
-const API_URL = (import.meta.env.VITE_API_URL || 'http://localhost:5000/api').replace(/\/$/, '');
+import { normalizeApiUrl } from '../utils/apiUrl.js';
+
+const API_URL = normalizeApiUrl(import.meta.env.VITE_API_URL || 'http://localhost:5000/api');
 const TOKEN_KEY = 'studynova_token';
 
 export const tokenStore = {

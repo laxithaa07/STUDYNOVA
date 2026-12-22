@@ -1,7 +1,7 @@
 const express = require('express');
 const cors = require('cors');
 const mongoose = require('mongoose');
-const { config } = require('./config/env');
+const { config, isAllowedClientOrigin } = require('./config/env');
 const authRoutes = require('./routes/authRoutes');
 const sessionRoutes = require('./routes/sessionRoutes');
 const analyticsRoutes = require('./routes/analyticsRoutes');
@@ -37,7 +37,7 @@ app.use(
   cors({
     origin: (origin, callback) => {
       // Allow tools without an Origin header (Postman, curl) and the configured frontend(s).
-      if (!origin || config.clientUrls.includes(origin) || isLocalDevelopmentOrigin(origin)) return callback(null, true);
+      if (!origin || isAllowedClientOrigin(origin) || isLocalDevelopmentOrigin(origin)) return callback(null, true);
       return callback(null, false);
     },
   })
