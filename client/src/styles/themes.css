@@ -1,0 +1,162 @@
+:root[data-theme='light'] body {
+  background-image: radial-gradient(900px 520px at 85% -8%, rgba(124, 58, 237, 0.12), transparent 60%),
+    radial-gradient(760px 480px at -5% 12%, rgba(79, 70, 229, 0.09), transparent 60%), linear-gradient(180deg, var(--bg-1), var(--bg-0));
+}
+
+:root[data-theme='light'] a:hover,
+:root[data-theme='light'] .land-links a:hover {
+  color: var(--primary-700);
+}
+
+:root[data-theme='light'] .sidebar {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.98), rgba(248, 246, 255, 0.98));
+}
+
+:root[data-theme='light'] .nav-link:hover,
+:root[data-theme='light'] .nav-link.active {
+  color: var(--text);
+}
+
+:root[data-theme='light'] .mobile-bar {
+  background: rgba(250, 249, 255, 0.92);
+}
+
+:root[data-theme='light'] .card {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.98), rgba(255, 255, 255, 0.88));
+}
+
+:root[data-theme='light'] input,
+:root[data-theme='light'] select,
+:root[data-theme='light'] textarea {
+  background: rgba(255, 255, 255, 0.9);
+}
+
+:root[data-theme='light'] input[type='date'],
+:root[data-theme='light'] input[type='time'],
+:root[data-theme='light'] .select {
+  color-scheme: light;
+}
+
+:root[data-theme='light'] .preview-session,
+:root[data-theme='light'] .slot {
+  background: rgba(245, 243, 255, 0.8);
+}
+
+:root[data-theme='light'] .cal-cell {
+  background: rgba(91, 63, 154, 0.045);
+}
+
+:root[data-theme='light'] .cal-cell.today .cal-day,
+:root[data-theme='light'] .cal-cell.selected .cal-day,
+:root[data-theme='light'] .btn-primary,
+:root[data-theme='light'] .icon-btn.accent {
+  color: #fff;
+}
+
+:root[data-theme='light'] .settings-section .card-head {
+  margin-bottom: 20px;
+}
+
+.settings-page {
+  max-width: 780px;
+}
+
+.theme-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.theme-option {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  text-align: left;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--text-dim);
+  transition: border-color 0.2s, background 0.2s, color 0.2s;
+}
+
+.theme-option span {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.theme-option strong {
+  color: var(--text);
+}
+
+.theme-option small {
+  color: var(--text-faint);
+}
+
+.theme-option:hover,
+.theme-option.selected {
+  border-color: var(--primary);
+  background: var(--grad-soft);
+  color: var(--primary);
+}
+
+.profile-preview {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.profile-preview .avatar,
+.sidebar-user .avatar {
+  object-fit: cover;
+}
+
+.profile-preview .avatar {
+  width: 58px;
+  height: 58px;
+  border-radius: 17px;
+}
+
+.profile-preview > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-preview > div span {
+  color: var(--text-faint);
+  font-size: 0.85rem;
+}
+
+.settings-hint {
+  font-size: 0.82rem;
+}
+
+.invite-form {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.invite-form .field {
+  flex: 1;
+}
+
+.invite-form .btn {
+  flex-shrink: 0;
+}
+
+.invite-copy {
+  margin-top: 12px;
+}
+
+@media (max-width: 560px) {
+  .theme-options {
+    grid-template-columns: 1fr;
+  }
+
+  .invite-form {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}

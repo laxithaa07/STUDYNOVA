@@ -1,0 +1,65 @@
+:root {
+  /* Midnight navy surfaces */
+  --bg-0: #070718;
+  --bg-1: #0b0b26;
+  --bg-2: #11113a;
+  --surface: rgba(255, 255, 255, 0.045);
+  --surface-2: rgba(255, 255, 255, 0.075);
+  --surface-solid: #12123a;
+  --border: rgba(167, 139, 250, 0.16);
+  --border-strong: rgba(196, 181, 253, 0.32);
+
+  /* Purple + lavender */
+  --primary: #8b5cf6;
+  --primary-600: #7c3aed;
+  --primary-700: #6d28d9;
+  --lavender: #c4b5fd;
+  --lavender-soft: #ede9fe;
+  --grad: linear-gradient(135deg, #a78bfa 0%, #7c3aed 55%, #6d28d9 100%);
+  --grad-soft: linear-gradient(135deg, rgba(167, 139, 250, 0.22), rgba(109, 40, 217, 0.12));
+
+  --text: #eeeaff;
+  --text-dim: #b5b1da;
+  --text-faint: #8582b4;
+
+  --success: #34d399;
+  --warning: #fbbf24;
+  --danger: #fb7185;
+  --info: #60a5fa;
+
+  --radius-sm: 10px;
+  --radius: 16px;
+  --radius-lg: 22px;
+  --shadow: 0 10px 40px -12px rgba(4, 3, 30, 0.7), 0 1px 0 rgba(255, 255, 255, 0.04) inset;
+  --shadow-glow: 0 10px 40px -10px rgba(124, 58, 237, 0.65);
+
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Outfit', 'Inter', system-ui, sans-serif;
+
+  --sidebar-w: 264px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg-0: #f5f3ff;
+  --bg-1: #fbfaff;
+  --bg-2: #fff;
+  --surface: rgba(91, 63, 154, 0.055);
+  --surface-2: rgba(91, 63, 154, 0.09);
+  --surface-solid: #fff;
+  --border: rgba(91, 63, 154, 0.16);
+  --border-strong: rgba(109, 40, 217, 0.3);
+  --primary: #7c3aed;
+  --primary-600: #6d28d9;
+  --primary-700: #5b21b6;
+  --lavender: #6d28d9;
+  --lavender-soft: #4c1d95;
+  --grad: linear-gradient(135deg, #a78bfa 0%, #7c3aed 55%, #6d28d9 100%);
+  --grad-soft: linear-gradient(135deg, rgba(167, 139, 250, 0.18), rgba(109, 40, 217, 0.07));
+  --text: #201a35;
+  --text-dim: #5e5871;
+  --text-faint: #7f7893;
+  --shadow: 0 10px 34px -18px rgba(49, 35, 83, 0.25), 0 1px 0 rgba(255, 255, 255, 0.8) inset;
+  --shadow-glow: 0 10px 40px -10px rgba(124, 58, 237, 0.3);
+}
